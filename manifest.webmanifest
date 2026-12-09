@@ -1,0 +1,26 @@
+{
+  "name": "示波器虛擬實驗室｜函數波產生器 × 示波器",
+  "short_name": "示波器實驗室",
+  "description": "高一物理 3D 虛擬實驗室：函數波產生器與示波器的介面介紹、語音教學、李賽氏圖形、觸發與拍頻等操作實例與小測驗。",
+  "lang": "zh-Hant-TW",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#16262a",
+  "theme_color": "#0d5560",
+  "categories": ["education", "science"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "操作實例", "short_name": "實例", "url": "./index.html#exp", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "小測驗", "short_name": "測驗", "url": "./index.html#quiz", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
